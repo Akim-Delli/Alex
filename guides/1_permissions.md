@@ -2,7 +2,7 @@
 
 Welcome to Project Alex - the Agentic Learning Equities eXplainer! 
 
-Alex is an AI-powered personal financial planner that will help users manage their investment portfolios and plan for retirement. Throughout this course, we'll build a complete AI system using AWS services.
+Alex is an AI-powered personal financial planner that helps users manage investment portfolios and plan for retirement. In this project, you'll build a complete AI system using AWS services.
 
 ## What is Alex?
 
@@ -16,7 +16,7 @@ Alex will help users:
 
 There's a file `gameplan.md` in the project root that describes the entire Alex project to an AI Agent, so that you can ask questions and get help. There's also an identical `CLAUDE.md` and `AGENTS.md` file. If you need help, simply start your favorite AI Agent, and give it this instruction:
 
-> I am a student on the course AI in Production. We are in the course repo. Read the file `gameplan.md` for a briefing on the project. Read this file completely and read all the linked guides carefully. Do not start any work apart from reading and checking directory structure. When you have completed all reading, let me know if you have questions before we get started.
+> Read the file `gameplan.md` for a full briefing on this project. Read this guide completely and review all linked guides carefully. Do not start implementation yet; begin by reading and checking the directory structure. When done, tell me if you have any questions before we start.
 
 Then after answering any questions, say exactly which guide you're on, and any issues you're experiencing. Your agent will be fully educated and ready to help. Allow it to run aws and terraform commands to investigate. Be careful to validate every suggestion; always ask for the root cause of problems, and for evidence to convince you it has proven the root cause. LLMs have a tendency to jump to conclusions, but they often correct themselves when they need to provide evidence.
 

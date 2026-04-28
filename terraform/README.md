@@ -4,7 +4,7 @@ This directory contains Terraform configurations for the Alex Financial Planner 
 
 ## Structure
 
-Each part of the course has its own independent Terraform directory:
+Each project phase has its own independent Terraform directory:
 
 - **`2_sagemaker/`** - SageMaker serverless endpoint for embeddings (Guide 2)
 - **`3_ingestion/`** - S3 Vectors, Lambda, and API Gateway for document ingestion (Guide 3)
@@ -32,7 +32,7 @@ Each part of the course has its own independent Terraform directory:
 
 ## Usage
 
-For each part of the course:
+For each project phase:
 
 ```bash
 # Navigate to the specific part's directory

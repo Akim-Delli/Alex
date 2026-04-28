@@ -1,10 +1,10 @@
-# Alex - AI in Production Course Project Guide
+# Alex Project Guide
 
 ## Project Overview
 
-**Alex** (Agentic Learning Equities eXplainer) is a multi-agent enterprise-grade SaaS financial planning platform. This is the capstone project for Weeks 3 and 4 of the "AI in Production" course taught by Ed Donner on Udemy that deploys Agent solutions to production.
+**Alex** (Agentic Learning Equities eXplainer) is a multi-agent enterprise-grade SaaS financial planning platform designed to deploy agentic solutions to production.
 
-The user is a student on the course. You are working with the user to help them build Alex successfully. The user is working in Cursor (the VS Code fork), and they might be on a Windows PC, a Mac (intel or Apple silicon) or a Linux machine. All python code is run with uv and there are uv projects in every directory that needs it. The student is familiar with AWS services (Lambda, App Runner, Cloudfront) and has been introduced to Terraform, uv, NextJS and docker. They have budget alerts set, but they should still regularly check the billing screens in AWS console to keep a close watch on costs.
+You are working with the user to help them build Alex successfully. The user is working in Cursor (the VS Code fork), and they might be on a Windows PC, a Mac (intel or Apple silicon) or a Linux machine. All python code is run with uv and there are uv projects in every directory that needs it. The user is familiar with AWS services (Lambda, App Runner, Cloudfront) and has been introduced to Terraform, uv, NextJS and docker. They have budget alerts set, but they should still regularly check the billing screens in AWS console to keep a close watch on costs.
 
 The student has an AWS root user, and also an IAM user called "aiengineer" with permissions. They have run `aws configure` and should be signed in as the aiengineer user with their default region.
 
@@ -558,8 +558,8 @@ If you're stuck:
 2. **Review error messages** - Look at CloudWatch logs, not just terminal output
 3. **Verify prerequisites** - Is Docker running? Are permissions set? Is terraform.tfvars configured?
 4. **Contact the instructor**:
-   - **Post a question in Udemy** - Include your guide number, error message, and what you've tried
-   - **Email Ed Donner**: ed@edwarddonner.com
+   - **Open a project issue** - Include your guide number, error message, and what you've tried
+   - **Contact your project maintainer** with logs and reproduction steps
 
 When asking for help, include:
 - Which guide/day you're on
@@ -585,9 +585,7 @@ When helping students:
 ---
 
 ### Course Context
-- Instructor: Ed Donner
-- Platform: Udemy
-- Course: AI in Production
+- Project: Alex
 - Project: "Alex" - Capstone for Weeks 3-4
 
 ---
